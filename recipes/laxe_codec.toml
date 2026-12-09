@@ -1,0 +1,62 @@
+# Copyright (c) Meta Platforms, Inc. and affiliates.
+# All rights reserved.
+#
+# This source code is licensed under the license found in the
+# LICENSE file in the root directory of this source tree.
+#
+# LAXE codec: joint training of the latent action encoder and the Cosmos3-Nano decoder
+# (17-frame clip -> 1 latent token), experiment `laxe_codec`.
+# The paper's configuration: 128 GPUs (4-way shard x 32 replicas), 200,000 iterations, peak learning rate 2e-4.
+# Launch with scripts/train_codec.sh, which sets the environment the recipe reads.
+#
+# data_parallel_shard_degree x data_parallel_replicate_degree must equal the number of ranks;
+# scripts/train_codec.sh adjusts both automatically for any rank count.
+# `cycle_lengths` is the length of the learning-rate schedule and must stay above `max_iter`.
+
+[job]
+task       = "vfm"
+experiment = "laxe_codec"
+project    = "laxe"
+group      = "codec"
+name       = "laxe_codec"
+wandb_mode = "offline"
+
+[model]
+precision = "bfloat16"
+max_num_tokens_after_packing = -1
+
+[model.parallelism]
+data_parallel_shard_degree     = 4
+data_parallel_replicate_degree = 32
+
+[model.compile]
+enabled = true
+
+[model.ema]
+enabled = true
+
+[model.tokenizer]
+vae_path = "${oc.env:WAN_VAE_PATH}"
+
+[scheduler]
+cycle_lengths = [200500]
+f_start       = [1.0e-6]
+f_max         = [1.0]
+f_min         = [0.1]
+warm_up_steps = [600]
+
+[trainer]
+max_iter        = 200000
+grad_accum_iter = 1
+logging_iter    = 10
+
+[trainer.callbacks.compile_tokenizer]
+enabled = false
+
+[checkpoint]
+# Warm start (model weights only): Cosmos3-Nano converted to DCP including its vision tower.
+load_path = "${oc.env:BASE_CHECKPOINT_PATH}"
+save_iter = 5000
+
+[dataloader_train]
+max_samples_per_batch = 16

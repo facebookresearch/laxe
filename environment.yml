@@ -1,0 +1,14 @@
+# Copyright (c) Meta Platforms, Inc. and affiliates.
+# All rights reserved.
+#
+# This source code is licensed under the license found in the
+# LICENSE file in the root directory of this source tree.
+#
+# Conda environment for LAXE: Python 3.13 and FFmpeg (video decoding). Then run scripts/setup_env.sh.
+name: laxe
+channels:
+  - conda-forge
+dependencies:
+  - python=3.13
+  - pip
+  - ffmpeg
