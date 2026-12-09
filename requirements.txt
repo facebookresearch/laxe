@@ -4,7 +4,7 @@
 numpy>=2.0,<2.3
 scipy
 einops
-transformers==4.57.1
+transformers==5.10.1
 diffusers>=0.39.0
 accelerate
 peft
