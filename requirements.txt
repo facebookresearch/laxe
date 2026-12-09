@@ -49,7 +49,7 @@ jsonlines
 draccus==0.10.0
 deepdiff
 # Xiaomi-Robotics-1 trainer.
-lightning==2.5.3
+lightning==2.6.6
 mmengine==0.10.7
 liger-kernel==0.6.5
 qwen-vl-utils
