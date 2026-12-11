@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2560" height="24" viewBox="0 0 2560 24">
+<rect x="0" y="0" width="2560" height="24" fill="#f2f2f2"/>
+<line x1="0.0" y1="0" x2="0.0" y2="24" stroke="#333" stroke-width="1"/>
+<line x1="312.68" y1="0" x2="312.68" y2="24" stroke="#333" stroke-width="1"/>
+<line x1="625.33" y1="0" x2="625.33" y2="24" stroke="#333" stroke-width="1"/>
+<rect x="938.02" y="8.4" width="312.68" height="7.2" fill="#6a8fbf" fill-opacity="0.81"/>
+<line x1="938.02" y1="0" x2="938.02" y2="24" stroke="#333" stroke-width="1"/>
+<rect x="1250.7" y="8.4" width="312.65" height="7.2" fill="#6a8fbf" fill-opacity="1.00"/>
+<line x1="1250.7" y1="0" x2="1250.7" y2="24" stroke="#333" stroke-width="1"/>
+<rect x="1563.35" y="8.4" width="312.68" height="7.2" fill="#6a8fbf" fill-opacity="1.00"/>
+<line x1="1563.35" y1="0" x2="1563.35" y2="24" stroke="#333" stroke-width="1"/>
+<rect x="1876.03" y="8.4" width="312.68" height="7.2" fill="#6a8fbf" fill-opacity="1.00"/>
+<line x1="1876.03" y1="0" x2="1876.03" y2="24" stroke="#333" stroke-width="1"/>
+<rect x="2188.71" y="8.4" width="312.65" height="7.2" fill="#6a8fbf" fill-opacity="1.00"/>
+<line x1="2188.71" y1="0" x2="2188.71" y2="24" stroke="#333" stroke-width="1"/>
+<rect x="2501.36" y="8.4" width="58.63" height="7.2" fill="#6a8fbf" fill-opacity="0.62"/>
+<line x1="2501.36" y1="0" x2="2501.36" y2="24" stroke="#333" stroke-width="1"/>
+<circle cx="1055.27" cy="12.0" r="5.3" fill="#e0a020"/>
+<circle cx="1152.97" cy="12.0" r="5.3" fill="#e0a020"/>
+<circle cx="1582.9" cy="12.0" r="5.3" fill="#e0a020"/>
+<circle cx="2266.86" cy="12.0" r="5.3" fill="#e0a020"/>
+</svg>
