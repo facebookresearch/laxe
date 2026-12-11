@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+outputs/
+checkpoints/
+wandb/
+*.ckpt
+*.pt
+*.pth
+*.safetensors
+*.npz
+xr1/xr1/assets/config.py

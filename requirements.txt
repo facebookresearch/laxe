@@ -1,0 +1,61 @@
+# Python packages for LAXE (Python 3.13). Install them with scripts/setup_env.sh: it installs PyTorch for your
+# CPU architecture first, then this file, then LeRobot and the CUDA extensions (flash-attn, Transformer Engine,
+# NATTEN).
+numpy>=2.0,<2.3
+scipy
+einops
+transformers==4.57.1
+diffusers>=0.39.0
+accelerate
+peft
+safetensors
+huggingface_hub>=0.34,<1.0
+hydra-core==1.3.2
+omegaconf
+attrs
+cattrs
+pydantic
+pyyaml
+loguru
+termcolor
+tqdm
+typing_extensions
+regex
+psutil
+fsspec
+pyarrow
+pandas
+h5py
+av
+imageio
+imageio-ffmpeg
+pillow
+opencv-python-headless
+msgpack
+websockets
+tyro
+iopath
+multi-storage-client
+boto3
+wandb
+tensorboard
+nvidia-ml-py
+# Imported at module level by cosmos_framework (data/generator/joint_dataloader.py, callbacks/heart_beat.py).
+webdataset
+pytz
+# LeRobot dataset access (setup_env.sh installs lerobot itself without its version pins).
+datasets>=4.0,<5.0
+jsonlines
+draccus==0.10.0
+deepdiff
+# Xiaomi-Robotics-1 trainer.
+lightning==2.5.3
+mmengine==0.10.7
+liger-kernel==0.6.5
+qwen-vl-utils
+# Building the CUDA extensions from source (pip builds them with --no-build-isolation, in this environment).
+ninja
+packaging
+setuptools
+wheel<0.49  # flash-attn 2.7.4.post1's setup.py imports wheel.bdist_wheel, deprecated since wheel 0.46
+cmake
