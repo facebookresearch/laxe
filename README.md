@@ -5,7 +5,7 @@
 **Xinxuan Lu**<sup>1</sup>, **Zhe Wang**<sup>2,&dagger;</sup>, **Shanlin Sun**<sup>2,&dagger;</sup>, **Yuanhao Zhai**<sup>2</sup>, **Wenyi Wu**<sup>2</sup>, **Mengmeng Frost Xu**<sup>2</sup>, **Wei Liu**<sup>2</sup>, **Charless Fowlkes**<sup>1</sup>  
 <sup>1</sup>University of California, Irvine &nbsp;·&nbsp; <sup>2</sup>Meta &nbsp;·&nbsp; <sup>&dagger;</sup>Project lead
 
-<a href="https://facebookresearch.github.io/laxe/"><img src="docs/favicon.svg" alt="LAXE" width="20" height="20" align="absmiddle"> Project Page</a>
+<a href="https://facebookresearch.github.io/laxe/"><img src="docs/favicon.svg" alt="LAXE" width="20" height="20" align="absmiddle"> Project Page</a> &nbsp;·&nbsp; [Paper (arXiv:2612.17745)](https://arxiv.org/abs/2612.17745)
 
 ![LAXE: Learning a Unified Latent Action Space across Embodiments](docs/og-card.png)
 
@@ -63,4 +63,14 @@ See [CONTRIBUTING.md](CONTRIBUTING.md) and our [Code of Conduct](CODE_OF_CONDUCT
 
 ## Citation
 
-A BibTeX entry will be added when the paper is publicly available.
+```bibtex
+@misc{lu2026laxe,
+  title = {{LAXE}: Learning a Unified Latent Action Space across Embodiments},
+  author = {Xinxuan Lu and Zhe Wang and Shanlin Sun and Yuanhao Zhai and Wenyi Wu and Mengmeng Xu and Wei Liu and Charless Fowlkes},
+  year = {2026},
+  eprint = {2612.17745},
+  archivePrefix = {arXiv},
+  primaryClass = {cs.RO},
+  url = {https://arxiv.org/abs/2612.17745},
+}
+```
