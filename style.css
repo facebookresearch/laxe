@@ -203,6 +203,10 @@ section[id] { scroll-margin-top: 58px; }
 .hero-stage .tile[data-pos="tr"] { grid-area: tr; }
 .hero-stage .tile[data-pos="bl"] { grid-area: bl; }
 .hero-stage .tile[data-pos="br"] { grid-area: br; }
+.hero-stage.hero-single { display: block; }
+.hero-stage.hero-single .tile { border: 1px solid #dfe3ea; }
+.hero-stage.hero-single .tile.main .tile-vid { flex: none; aspect-ratio: 1280 / 672; }
+.hero-stage.hero-single .tile-vid > video { object-fit: contain; }
 .pip { position: absolute; right: 7px; bottom: 7px; width: 41%; border-radius: 6px; overflow: hidden; border: 2px solid rgba(255, 255, 255, 0.85); box-shadow: 0 2px 8px rgba(0, 0, 0, 0.45); background: #0f1115; }
 .pip.pip-pair { border-color: #8b5cf6; }
 .pip video { width: 100%; height: auto; display: block; }

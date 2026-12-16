@@ -20,7 +20,7 @@
 <meta name="twitter:title" content="LAXE: Learning a Unified Latent Action Space across Embodiments">
 <meta name="twitter:description" content="One encoder and world action model decoder across 19 robot and human datasets. Policies predict only latents and learn from any robot or human video.">
 <meta name="twitter:image" content="https://facebookresearch.github.io/laxe/og-card.png">
-<link rel="preload" as="image" href="assets/hero/hero_t1_hand_a11.jpg">
+<link rel="preload" as="image" href="assets/hero/laxe_overview.jpg">
 <style>
 *,*::before,*::after{box-sizing:border-box}
 body{margin:0;background:#fff;color:#1b1d21;font:400 16px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
@@ -57,6 +57,10 @@ body{margin:0;background:#fff;color:#1b1d21;font:400 16px/1.6 -apple-system,Blin
 .hero-stage .tile.enc .tile-bar{background:#2f6fb5}
 .hero-stage .tile.dec .tile-bar{background:#147a6a}
 .hero-stage .tile.dec2 .tile-bar{background:#6d28d9}
+.hero-stage.hero-single{display:block}
+.hero-stage.hero-single .tile{border:1px solid #dfe3ea}
+.hero-stage.hero-single .tile.main .tile-vid{flex:none;aspect-ratio:1280/672}
+.hero-stage.hero-single .tile-vid>video{object-fit:contain}
 .pip{position:absolute;right:7px;bottom:7px;width:41%;border-radius:6px;overflow:hidden;border:2px solid rgba(255,255,255,.85);background:#0f1115}
 .pip video{width:100%;height:auto;display:block}
 .pip .pip-bar{padding:2px 6px;font-size:10px;font-weight:700;color:#fff;background:#6d28d9;text-align:center}
@@ -113,46 +117,12 @@ body{margin:0;background:#fff;color:#1b1d21;font:400 16px/1.6 -apple-system,Blin
 </nav>
 
 <section id="hero" class="hero">
-  <div class="hero-legend" aria-label="Hero color key">
-    <span class="hl-enc">Encoded hand</span>
-    <span class="hl-arrow">&rarr; <i>z</i> &rarr;</span>
-    <span class="hl-dec">Decoded robots</span>
-    <span class="hl-sep" aria-hidden="true"></span>
-    <span class="hl-pair">Purple: bimanual (Encoded &rarr; Decoded)</span>
+  <div class="hero-stage hero-single" id="hero-stage" data-ssr="1">
+    <div class="tile main">
+      <div class="tile-vid"><video src="assets/hero/laxe_overview.mp4" poster="assets/hero/laxe_overview.jpg" muted playsinline preload="auto" aria-label="LAXE overview video"></video></div>
+    </div>
   </div>
-  <div class="hero-stage" id="hero-stage" data-ssr="1">
-    <div class="tile main enc">
-      <div class="tile-vid"><video src="assets/hero/hero_t1_hand_a11.mp4" poster="assets/hero/hero_t1_hand_a11.jpg" muted playsinline preload="auto" aria-label="Hand video"></video></div>
-      <div class="tile-bar">Encoded &middot; Hand video</div>
-    </div>
-    <div class="tile dec" data-pos="tl">
-      <div class="tile-vid"><video src="assets/hero/hero_t1_libero_a11_s1.mp4" poster="assets/hero/hero_t1_libero_a11_s1.jpg" muted playsinline preload="auto" style="object-position:50% 62%" aria-label="LIBERO"></video></div>
-      <div class="tile-bar">Decoded &middot; LIBERO</div>
-    </div>
-    <div class="tile dec" data-pos="tr">
-      <div class="tile-vid"><video src="assets/hero_v2/hero_v2_t1_robocasa_a11_D3_s3_right.mp4" poster="assets/hero_v2/hero_v2_t1_robocasa_a11_D3_s3_right.jpg" muted playsinline preload="auto" style="object-position:50% 58%" aria-label="RoboCasa365"></video></div>
-      <div class="tile-bar">Decoded &middot; RoboCasa365</div>
-    </div>
-    <div class="tile dec" data-pos="bl">
-      <div class="tile-vid"><video src="assets/hero_v2/hero_v2_t1_robolab_a11_pp8_s0.mp4" poster="assets/hero_v2/hero_v2_t1_robolab_a11_pp8_s0.jpg" muted playsinline preload="auto" style="object-position:50% 50%" aria-label="RoboLab"></video></div>
-      <div class="tile-bar">Decoded &middot; RoboLab</div>
-    </div>
-    <div class="tile dec2" data-pos="br">
-      <div class="tile-vid">
-        <video src="assets/hero/hero_t2_robotwin_a08_s1.mp4" poster="assets/hero/hero_t2_robotwin_a08_s1.jpg" muted playsinline preload="auto" style="object-position:50% 50%" aria-label="RoboTwin, two arms"></video>
-        <div class="pip pip-pair">
-          <video src="assets/hero/hero_t2_hand_a08_masked.mp4" poster="assets/hero/hero_t2_hand_a08_masked.jpg" muted playsinline preload="auto" aria-label="Two-hand video"></video>
-          <div class="pip-bar">Encoded &middot; Two hands</div>
-        </div>
-        <span class="hero-arrow ha-rtw" aria-hidden="true"><svg viewBox="0 0 68 44" width="68" height="44" fill="none" xmlns="http://www.w3.org/2000/svg"><line x1="56" y1="36" x2="22.3" y2="16.1" stroke="#ffffff" stroke-width="9" stroke-linecap="round"/><polygon points="12.0,10.0 29.8,9.5 20.1,25.8" fill="#ffffff" stroke="#ffffff" stroke-width="4" stroke-linejoin="round"/><line x1="56" y1="36" x2="22.3" y2="16.1" stroke="#7c3aed" stroke-width="4.8" stroke-linecap="round"/><polygon points="12.0,10.0 29.8,9.5 20.1,25.8" fill="#7c3aed"/></svg></span>
-      </div>
-      <div class="tile-bar">Bimanual &middot; RoboTwin</div>
-    </div>
-    <span class="hero-arrow ha-tl" aria-hidden="true"><svg viewBox="0 0 68 44" width="68" height="44" fill="none" xmlns="http://www.w3.org/2000/svg"><line x1="60" y1="29" x2="19.6" y2="18.1" stroke="#ffffff" stroke-width="9" stroke-linecap="round"/><polygon points="8.0,15.0 25.0,9.7 20.0,28.1" fill="#ffffff" stroke="#ffffff" stroke-width="4" stroke-linejoin="round"/><line x1="60" y1="29" x2="19.6" y2="18.1" stroke="#e8710a" stroke-width="4.8" stroke-linecap="round"/><polygon points="8.0,15.0 25.0,9.7 20.0,28.1" fill="#e8710a"/></svg></span>
-    <span class="hero-arrow ha-bl" aria-hidden="true"><svg viewBox="0 0 68 44" width="68" height="44" fill="none" xmlns="http://www.w3.org/2000/svg"><line x1="60" y1="15" x2="19.6" y2="25.9" stroke="#ffffff" stroke-width="9" stroke-linecap="round"/><polygon points="8.0,29.0 20.0,15.9 25.0,34.3" fill="#ffffff" stroke="#ffffff" stroke-width="4" stroke-linejoin="round"/><line x1="60" y1="15" x2="19.6" y2="25.9" stroke="#e8710a" stroke-width="4.8" stroke-linecap="round"/><polygon points="8.0,29.0 20.0,15.9 25.0,34.3" fill="#e8710a"/></svg></span>
-    <span class="hero-arrow ha-tr" aria-hidden="true"><svg viewBox="0 0 68 44" width="68" height="44" fill="none" xmlns="http://www.w3.org/2000/svg"><line x1="8" y1="29" x2="48.4" y2="18.1" stroke="#ffffff" stroke-width="9" stroke-linecap="round"/><polygon points="60.0,15.0 48.0,28.1 43.0,9.7" fill="#ffffff" stroke="#ffffff" stroke-width="4" stroke-linejoin="round"/><line x1="8" y1="29" x2="48.4" y2="18.1" stroke="#e8710a" stroke-width="4.8" stroke-linecap="round"/><polygon points="60.0,15.0 48.0,28.1 43.0,9.7" fill="#e8710a"/></svg></span>
-  </div>
-  <p class="hero-caption" id="hero-caption">One hand video, encoded once and executed by three different robots. Bottom right: a two-hand video on a two-armed robot.</p>
+  <p class="hero-caption" id="hero-caption"></p>
 </section>
 
 <section class="tldr">
